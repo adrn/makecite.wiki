@@ -133,3 +133,50 @@ Scikit-image
   year={2014},
   publisher={PeerJ Inc.}
 }
+
+F2PY
+
+@article{peterson2009f2py,
+  title={F2PY: a tool for connecting Fortran and Python programs},
+  author={Peterson, Pearu},
+  journal={International Journal of Computational Science and Engineering},
+  volume={4},
+  number={4},
+  pages={296--305},
+  year={2009},
+  publisher={Inderscience Publishers}
+}
+
+SymPy
+
+@article{meurer2017sympy,
+  title={SymPy: symbolic computing in Python},
+  author={Meurer, Aaron and Smith, Christopher P and Paprocki, Mateusz and {\v{C}}ert{\'\i}k, Ond{\v{r}}ej and Kirpichev, Sergey B and Rocklin, Matthew and Kumar, AMiT and Ivanov, Sergiu and Moore, Jason K and Singh, Sartaj and others},
+  journal={PeerJ Computer Science},
+  volume={3},
+  pages={e103},
+  year={2017},
+  publisher={PeerJ Inc.}
+}
+
+emcee
+
+
+@ARTICLE{2013PASP..125..306F,
+   author = {{Foreman-Mackey}, D. and {Hogg}, D.~W. and {Lang}, D. and {Goodman}, J.
+	},
+    title = "{emcee: The MCMC Hammer}",
+  journal = {\pasp},
+archivePrefix = "arXiv",
+   eprint = {1202.3665},
+ primaryClass = "astro-ph.IM",
+     year = 2013,
+    month = mar,
+   volume = 125,
+    pages = {306},
+      doi = {10.1086/670067},
+   adsurl = {http://adsabs.harvard.edu/abs/2013PASP..125..306F},
+  adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
+
+PyRAF (no citation)
