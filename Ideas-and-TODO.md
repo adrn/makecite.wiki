@@ -11,7 +11,7 @@ Questions:
 - 
 
 
-Popular packages (* is in astropy 2013 paper)
+Popular packages (* is in astropy 2018 paper)
 - Numpy(*)
 - Ipython
 - Scipy(*)
