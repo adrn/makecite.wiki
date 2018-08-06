@@ -3,6 +3,8 @@ TODO:
 - Use `pylint` to ignore packages that are imported but not used.
 - Add `python` citation to all.
 - Leave possibility of expanding to other languages and citation styles (bib vs bbl vs other citation methods).
+- Collect and construct a library of packages and references
+- 
 
 Questions:
 - What is the default output? `bibtex` text itself, or .bib file + .tex file?
