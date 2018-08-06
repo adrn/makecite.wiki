@@ -12,16 +12,19 @@ Questions:
 
 
 Popular packages
-- Numpy
+- Numpy(*)
 - Ipython
-- Matplotlib
-- Cython 
+- Scipy(*)
+- Matplotlib(*)
+- Cython(*) 
+- SOFA(*)
+- ERFA(*)
 - Pandas
 - scikit-learn
 - scikit-image
 - F2PY
 - SymPy
-- Astropy
+- Astropy (2013, 2018)
 - emcee
 - PyRAF
 - 
