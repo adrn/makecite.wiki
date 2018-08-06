@@ -9,3 +9,18 @@ TODO:
 Questions:
 - What is the default output? `bibtex` text itself, or .bib file + .tex file?
 - 
+
+
+Popular packages
+- Numpy
+- Ipython
+- Matplotlib
+- Cython 
+- Pandas
+- scikit-learn
+- scikit-image
+- F2PY
+- SymPy
+- Astropy
+- emcee
+- 
